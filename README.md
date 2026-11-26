@@ -14,7 +14,7 @@
 [![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/zhijie-yang-6b833491/)
 [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:zyang@mhfunds.com)
 
-### About Minghong Investment 🚘
+### About Minghong Investment 📈
 明汯投资于2014年在上海成立，借助强大的数据挖掘、统计分析和技术研发能力，构建了覆盖全周期、多策略、多品种的量化资产管理平台。
 自成立以来，明汯一直致力于成为国际一流量化投资机构，始终秉承“专业谦逊、务实高效、敬畏市场、感恩客户”的经营理念。作为国内较早一批将人工智能技术成功应用到金融市场的私募机构，公司管理规模位居行业前列，并成为国内较早一批管理规模突破500亿元的量化私募管理人。经过多年的持续投入和研发，在基础设施硬件及投研框架、交易系统等方面均已构建起行业较为领先综合优势。
 
